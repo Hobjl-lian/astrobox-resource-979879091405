@@ -3,7 +3,7 @@
     "id": "979879091405",
     "restype": "watchface",
     "name": "初音未来",
-    "description": "小而美系列初音未来主题表盘",
+    "description": "小而美系列初音未来主题表盘，支持多个自定义快捷跳转项和多张精美选图",
     "preview": [
       "media/小而美模板1.png",
       "media/小而美模板2.png",
