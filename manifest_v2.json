@@ -1,0 +1,83 @@
+{
+  "item": {
+    "id": "979879091405",
+    "restype": "watchface",
+    "name": "初音未来",
+    "description": "小而美系列初音未来主题表盘",
+    "preview": [
+      "media/小而美模板1.png",
+      "media/小而美模板2.png",
+      "media/小而美模板3.png"
+    ],
+    "icon": "media/容器 612@1x.png",
+    "cover": "media/初音未来宣传图.png",
+    "author": [
+      {
+        "name": "Hobjl",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "在爱发电查看更多",
+      "url": "https://afdian.com/item/811bdc5cd33211f0aaa85254001e7c00?utm_source=copylink&utm_medium=link",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmrw5xring": {
+      "version": "1.0.2",
+      "file_name": "downloads/初音未来-432-完整版.bin",
+      "versionCode": 65538
+    },
+    "xmrw5": {
+      "version": "1.0.2",
+      "file_name": "downloads/初音未来-432-完整版.bin",
+      "versionCode": 65538
+    },
+    "xmrw6": {
+      "version": "1.0.2",
+      "file_name": "downloads/初音未来-432-完整版.bin",
+      "versionCode": 65538
+    },
+    "xmb10": {
+      "version": "1.0.4",
+      "file_name": "downloads/初音未来-212-完整版.bin",
+      "versionCode": 65540
+    },
+    "xmb10nfc": {
+      "version": "1.0.4",
+      "file_name": "downloads/初音未来-212-完整版.bin",
+      "versionCode": 65540
+    },
+    "xmb10p": {
+      "version": "1.0.3",
+      "file_name": "downloads/初音未来-336-完整版.bin",
+      "versionCode": 65539
+    },
+    "xmb11": {
+      "version": "1.0.4",
+      "file_name": "downloads/初音未来-212-完整版.bin",
+      "versionCode": 65540
+    },
+    "xmb11nfc": {
+      "version": "1.0.4",
+      "file_name": "downloads/初音未来-212-完整版.bin",
+      "versionCode": 65540
+    },
+    "xmb9p": {
+      "version": "1.0.3",
+      "file_name": "downloads/初音未来-336-完整版.bin",
+      "versionCode": 65539
+    },
+    "xmb9": {
+      "version": "1.0.5",
+      "file_name": "downloads/初音未来-192-完整版.bin",
+      "versionCode": 65541
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
